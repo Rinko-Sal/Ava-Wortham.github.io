@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ava Wortham</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #03284e;
+            color: #f5f7fa;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            padding: 18px;
+            background: #03284e;
+        }
+
+        nav a {
+            color: #f5f7fa;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            display: flex;
+            min-height: 60vh;
+            flex-direction: column;
+            justify-content: center;
+            padding: 48px max(24px, calc((100% - 760px) / 2));
+            scroll-margin-top: 55px;
+        }
+
+        section:nth-of-type(even) {
+            background: #0a3967;
+        }
+
+        h1 {
+            margin-bottom: 12px;
+            font-size: clamp(2.5rem, 8vw, 5rem);
+        }
+
+        h2 {
+            font-size: 2rem;
+        }
+
+        h3 {
+            margin-bottom: 8px;
+        }
+
+        p {
+            max-width: 600px;
+            font-size: 1.15rem;
+            line-height: 1.7;
+        }
+
+        .work-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        article {
+            padding: 8px 20px;
+            border-left: 3px solid #a9d6ff;
+            background: #03284e;
+        }
+
+        a {
+            color: #a9d6ff;
+        }
+    </style>
+</head>
+<body>
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#opinion-paper">Opinion Paper</a>
+        <a href="#work">Selected Work</a>
+        <a href="#ongoing">Ongoing Interests</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h1>Ava Wortham</h1>
+            <p>Computer Science student at Rowan University.</p>
+        </section>
+
+        <section id="about">
+            <h2>About</h2>
+            <p>
+                I'm Ava, a Junior Computer Science student at Rowan University.
+                I'm interested in human center computing as well as doing secondary work involving cybersecurity educationally, but I also have an interest and hobby in game design. 
+                Currently, I'm interesting in participating in research work that invlovles human computing interactions.
+            </p>
+        </section>
+
+        <section id="opinion-paper">
+            <h2>Opinion Paper</h2>
+            <h3>[Paper title]</h3>
+            <p><strong>My argument:</strong> [State the central claim of your paper.]</p>
+            <p><strong>Why it matters:</strong> [Summarize the reasoning, evidence, and implications.]</p>
+            <p><a href="opinion-paper.pdf">Read the paper (add opinion-paper.pdf to your site files)</a></p>
+        </section>
+
+        <section id="work">
+            <h2>Selected Work</h2>
+            <div class="work-list">
+                <article>
+                    <h3>Hotel Management System</h3>
+                    <p><strong>Question:</strong> [What were you trying to find out or build?]</p>
+                    <p><strong>Challenge:</strong> [What was difficult or technically interesting?]</p>
+                    <p><strong>My contribution:</strong> [What did you personally do? Add a project link if available.]</p>
+                </article>
+                <article>
+                    <h3>Online Gaming System</h3>
+                    <p><strong>Question:</strong> [What were you trying to find out or build?]</p>
+                    <p><strong>Challenge:</strong> [What was difficult or technically interesting?]</p>
+                    <p><strong>My contribution:</strong> [What did you personally do? Add a project link if available.]</p>
+                </article>
+                <article>
+                    <h3>[Project or research title]</h3>
+                    <p><strong>Question:</strong> [What were you trying to find out or build?]</p>
+                    <p><strong>Challenge:</strong> [What was difficult or technically interesting?]</p>
+                    <p><strong>My contribution:</strong> [What did you personally do? Add a project link if available.]</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="ongoing">
+            <h2>What I'm Exploring</h2>
+            <p>[Add a writeup, independent tool, open question, deep dive, or hobby you pursue beyond class assignments.]</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills &amp; Background</h2>
+            <p>[List relevant programming languages, tools, research methods, coursework, or experience.]</p>
+            <p><a href="Resume_Ava%20Wortham.pdf">My Resume (PDF)</a></p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p><a href="mailto:worthamava717@gmail.com">worthamava717@gmail.com</a></p>
+            <p><a href="https://github.com/Rinko-Sal">GitHub</a></p>
+        </section>
+    </main>
+</body>
+</html>
